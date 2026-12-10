@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover quality products at affordable prices.">
+    <title>ShopEase | Online Shopping</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <a href="index.html">ShopEase</a>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Search -->
+        <form action="#" method="get">
+            <label for="search">Search products:</label>
+            <input
+                type="search"
+                id="search"
+                name="search"
+                placeholder="Search for products..."
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- User Actions -->
+        <div class="user-actions">
+            <a href="#account">My Account</a>
+            <a href="#cart">Shopping Cart</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home">
+            <h1>Discover Your Favorite Products</h1>
+            <p>Shop the latest trends and enjoy amazing deals.</p>
+            <a href="#products">Shop Now</a>
+        </section>
+
+        <!-- Categories -->
+        <section id="categories">
+            <h2>Shop by Category</h2>
+
+            <div class="category-list">
+
+                <article class="category">
+                    <img src="image/electronics.jpg" alt="Electronics">
+                    <h3>Electronics</h3>
+                    <a href="#products">Explore</a>
+                </article>
+
+                <article class="category">
+                    <img src="image/fashion.jpg" alt="Fashion">
+                    <h3>Fashion</h3>
+                    <a href="#products">Explore</a>
+                </article>
+
+                <article class="category">
+                    <img src="image/home-living.jpg" alt="Home and Living">
+                    <h3>Home & Living</h3>
+                    <a href="#products">Explore</a>
+                </article>
+
+                <article class="category">
+                    <img src="image/accessories.jpg" alt="Accessories">
+                    <h3>Accessories</h3>
+                    <a href="#products">Explore</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="products">
+            <h2>Featured Products</h2>
+            <p>Check out our popular products.</p>
+
+            <div class="product-list">
+
+                <article class="product">
+                    <img src="image/headphones.jpg" alt="Wireless Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p>High-quality wireless headphones.</p>
+                    <p>Price: $49.99</p>
+                    <button type="button">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <img src="image/smartwatch.jpg" alt="Smart Watch">
+                    <h3>Smart Watch</h3>
+                    <p>Track your fitness and daily activities.</p>
+                    <p>Price: $79.99</p>
+                    <button type="button">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <img src="image/backpack.jpg" alt="Travel Backpack">
+                    <h3>Travel Backpack</h3>
+                    <p>A stylish backpack for everyday use.</p>
+                    <p>Price: $35.50</p>
+                    <button type="button">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <img src="image/sneakers.jpg" alt="Running Sneakers">
+                    <h3>Running Sneakers</h3>
+                    <p>Comfortable shoes for everyday activities.</p>
+                    <p>Price: $59.99</p>
+                    <button type="button">Add to Cart</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section id="offers">
+            <h2>Special Offers</h2>
+            <p>Enjoy exclusive discounts on selected products.</p>
+            <a href="#products">Explore Deals</a>
+        </section>
+
+        <!-- Shopping Cart -->
+        <section id="cart">
+            <h2>Shopping Cart</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Wireless Headphones</td>
+                        <td>$49.99</td>
+                        <td>1</td>
+                        <td>$49.99</td>
+                        <td><button type="button">Remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <p>Subtotal: $49.99</p>
+                <p>Shipping: $5.00</p>
+                <h3>Total: $54.99</h3>
+                <a href="#checkout">Proceed to Checkout</a>
+            </div>
+        </section>
+
+        <!-- Checkout -->
+        <section id="checkout">
+            <h2>Checkout</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full_name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Shipping Information</legend>
+
+                    <label for="address">Street Address:</label>
+                    <input type="text" id="address" name="address" required>
+
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city" required>
+
+                    <label for="postal-code">Postal Code:</label>
+                    <input type="text" id="postal-code" name="postal_code">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Payment Method</legend>
+
+                    <label>
+                        <input type="radio" name="payment" value="cash" required>
+                        Cash on Delivery
+                    </label>
+
+                    <label>
+                        <input type="radio" name="payment" value="card">
+                        Credit / Debit Card
+                    </label>
+
+                    <label>
+                        <input type="radio" name="payment" value="bank">
+                        Bank Transfer
+                    </label>
+                </fieldset>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <h2>About ShopEase</h2>
+            <p>
+                ShopEase is an online shopping platform that provides
+                quality products at affordable prices. Our goal is to
+                make online shopping simple, convenient, and enjoyable.
+            </p>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form action="#" method="post">
+
+                <label for="contact-name">Your Name:</label>
+                <input type="text" id="contact-name" name="name" required>
+
+                <label for="contact-email">Your Email:</label>
+                <input type="email" id="contact-email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>ShopEase</h2>
+                <p>Your trusted online shopping destination.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-support">
+                <h3>Customer Support</h3>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <p>&copy; 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>
